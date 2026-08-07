@@ -2,7 +2,6 @@
 
 Unity 클라이언트 개발자
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=kyhyum&show_icons=true&theme=default)](https://github.com/kyhyum)
 [![Email](https://img.shields.io/badge/Email-dudrhkd0225%40naver.com-blue?style=for-the-badge)](mailto:dudrhkd0225@naver.com)
 
 ---
@@ -54,16 +53,11 @@ Unity 기반 리듬 액션 게임입니다. FMOD Timeline 기반 음악 동기�
 - 노트 생명주기 관리 및 성능 최적화  
 - BPM / Snap 기반 노트 제작 Editor 툴  
 - Addressables로 스테이지 리소스 분리 및 로딩 최적화
-
-리포지토리: 
-
 ---
 
 ## Code Portfolio
 상세 구현 의도와 코드 리뷰는 별도 포트폴리오로 정리해두고 있습니다. 링크가 준비되면 이 섹션에 연결해 드립니다.
 - GitHub Code Samples:  https://github.com/kyhyum/exorcism-beat-code-samples
-- Notion Code Portfolio: 
-- Portfolio PDF: 
 
 ---
 
@@ -74,7 +68,6 @@ EXORCISM BEAT의 리듬 게임플레이 시스템, 콘텐츠 제작 도구, 클�
 
 ## 연락처
 - Email: dudrhkd0225@naver.com  
-- Personal site: 
 - GitHub: https://github.com/kyhyum
 
 ---
