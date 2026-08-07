@@ -74,7 +74,7 @@ EXORCISM BEAT의 리듬 게임플레이 시스템, 콘텐츠 제작 도구, 클�
 
 ## 연락처
 - Email: dudrhkd0225@naver.com  
-- Personal site: (추후 추가)  
+- Personal site: 
 - GitHub: https://github.com/kyhyum
 
 ---
