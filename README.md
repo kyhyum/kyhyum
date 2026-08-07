@@ -61,7 +61,7 @@ Unity 기반 리듬 액션 게임입니다. FMOD Timeline 기반 음악 동기�
 
 ## Code Portfolio
 상세 구현 의도와 코드 리뷰는 별도 포트폴리오로 정리해두고 있습니다. 링크가 준비되면 이 섹션에 연결해 드립니다.
-- GitHub Code Samples:  
+- GitHub Code Samples:  https://github.com/kyhyum/exorcism-beat-code-samples
 - Notion Code Portfolio: 
 - Portfolio PDF: 
 
